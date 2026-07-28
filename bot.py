@@ -23,7 +23,7 @@ GROUP_LINK = os.environ.get('GROUP_LINK', 'https://t.me/osinthere06')
 DARK_SOULS_LINK = os.environ.get('DARK_SOULS_LINK', 'https://t.me/+G6rmL1hYA-o2Mjk9')
 WELCOME_IMAGE = os.path.join(
     os.path.dirname(os.path.abspath(__file__)), '..', 'attached_assets',
-    'Gemini_Generated_Image_yxkl97yxkl97yxkl_1785191363319.png'
+    'Gemini_Generated_Image_yxkl97yxkl97yxkl.png'
 )
 
 if not BOT_TOKEN:
