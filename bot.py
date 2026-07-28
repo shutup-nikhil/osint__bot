@@ -21,10 +21,7 @@ ADMIN_ID = int(os.environ.get('ADMIN_ID', '7990697767'))
 API_URL = os.environ.get('API_URL', 'https://exploitsindia.site/osint/api.php?key=anish-exploits&type=number&num=')
 GROUP_LINK = os.environ.get('GROUP_LINK', 'https://t.me/osinthere06')
 DARK_SOULS_LINK = os.environ.get('DARK_SOULS_LINK', 'https://t.me/+G6rmL1hYA-o2Mjk9')
-WELCOME_IMAGE = os.path.join(
-    os.path.dirname(os.path.abspath(__file__)), '..', 'attached_assets',
-    'Gemini_Generated_Image_yxkl97yxkl97yxkl.png'
-)
+WELCOME_IMAGE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'Gemini_Generated_Image_yxkl97yxkl97yxkl.png')
 
 if not BOT_TOKEN:
     raise SystemExit("ERROR: BOT_TOKEN environment variable is not set! Please set it and restart the bot.")
